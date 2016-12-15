@@ -26,4 +26,38 @@
 
 英文名: `equal`
 
-# 4. 
+# 4. 冒号 `colon`
+
+符号: `:`
+
+中文名: `冒号`:[音:maohao]
+
+英文名: `colon`
+
+# 5. 分号 `semicolon`
+
+符号: `;`
+
+中文名: `分号`:[音:fenhao]
+
+英文名: `semicolon`;
+( semi-colon,和冒号很像)
+
+
+# 6. 逗号 `comma`
+
+符号: `,`
+
+中文名: `逗号`:[音:douhao]
+
+英文名: `comma`
+
+# 7. 句号 `full stop` 
+
+符号: `.` 或者 "。"
+
+中文名1: `句号`:[音:juhao]
+中文名2: `点`:[音:dian]
+
+英文名: `full stop`; `dot`
+
